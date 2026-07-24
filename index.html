@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width">
+    <title>title</title>
+    <link href="style.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+    <div class="content_main">
+        <div class="traffic_light">
+            <div id="red" class="active"></div>
+            <div id="green"></div>
+        </div>
+        <div class="road">
+            <div class="white-block"></div>
+            <div class="black-block"></div>
+            <div class="white-block"></div>
+            <div class="black-block"></div>
+            <div class="white-block"></div>
+            <div class="black-block"></div>
+            <div class="white-block"></div>
+            <div class="black-block"></div>
+        </div>
+        <button class="go_button">Идти</button>
+    </div>
+    <div class="container">
+        <div class="modal">
+            <div class="modal__header">
+                <span>logo</span>
+                <img src="cross.png">
+            </div>
+            <form class="modal__form">
+                <div>
+                    <input type="radio" class="modal__up" name="direction" value="0">
+                    <label for="up">Вверх</label>
+                </div>
+                <div>
+                    <input type="radio" class="modal__down" name="direction" value="1">
+                    <label for="down">Вниз</label>
+                </div>
+            </form>
+            <div class="btn">
+                <button disabled class="send_button">Отправить</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
